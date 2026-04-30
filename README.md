@@ -21,6 +21,7 @@ Spillet er laget for å kunne lastes direkte opp på GitHub Pages uten byggesteg
   - spill
   - brettmål
   - resultat etter brett
+  - leir mellom brett med oppgraderinger
   - game over
   - sluttresultat
   - restart
@@ -28,7 +29,12 @@ Spillet er laget for å kunne lastes direkte opp på GitHub Pages uten byggesteg
   - kjøtt
   - skinn
   - bein
+  - urter
   - trofé
+- Oppgraderinger i leiren mellom brett:
+  - høyere hopp og bedre mobilitet
+  - mer helse og pust
+  - sterkere spyd
 - Primitive trommer som bakgrunnsmusikk.
 - Lydeffekter for hopp, spyd, treff og pickups.
 - Pixelart-stemningsbilde på startskjermen.
@@ -39,12 +45,13 @@ Spillet er laget for å kunne lastes direkte opp på GitHub Pages uten byggesteg
 | Handling | Tast |
 |---|---|
 | Gå/løp | A/D eller piltaster |
-| Hopp | W, pil opp eller Space |
+| Hopp / dobbelthopp | W, pil opp eller Space |
 | Snik | Shift |
 | Spydstøt | J |
 | Kast spyd | K |
 | Pause | P |
 | Lyd av/på | M |
+| Oppgraderinger i leiren | 1 / 2 / 3 |
 | Gå videre/restart | Enter |
 
 ## Hvordan spille
@@ -53,7 +60,8 @@ Spillet er laget for å kunne lastes direkte opp på GitHub Pages uten byggesteg
 2. Finn og fell dyr.
 3. Samle nok kjøtt/skinn/trofé i henhold til målet for brettet.
 4. Gå til leirbålet/bålplassen.
-5. Trykk **Enter** for neste brett eller ny jakt.
+5. Bruk ressursene i leiren på oppgraderinger.
+6. Trykk **Enter** for neste brett eller ny jakt.
 
 Dyrene reagerer på avstand, lyd og skade. Sniking gjør deg roligere, mens hopping, løping og angrep lager mer uro. Rein kan få panikk eller angripe. Villsvin og ulv er mer direkte farlige.
 

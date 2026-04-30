@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const FALLBACK_LEVELS = {"levels": [{"id": "riverbank", "name": "Brett 1: Elvebredden", "subtitle": "Første jakt etter vårflommen", "story": "Røyken fra leiren ligger lavt over lyngen. Barna venter på kjøtt, og jegeren følger ferske spor langs elvebredden.", "width": 2700, "height": 720, "ambient": "river", "start": {"x": 90, "y": 410}, "objective": {"meat": 6, "hides": 1, "text": "Samle minst 6 kjøtt og 1 skinn. Gå tilbake til leirbålet."}, "exit": {"x": 2520, "y": 442, "w": 120, "h": 80, "label": "Leirbål"}, "platforms": [{"x": 0, "y": 505, "w": 430, "h": 95, "type": "earth"}, {"x": 470, "y": 525, "w": 360, "h": 90, "type": "earth"}, {"x": 880, "y": 500, "w": 390, "h": 100, "type": "earth"}, {"x": 1320, "y": 528, "w": 340, "h": 90, "type": "earth"}, {"x": 1710, "y": 502, "w": 360, "h": 100, "type": "earth"}, {"x": 2130, "y": 520, "w": 570, "h": 100, "type": "earth"}, {"x": 305, "y": 392, "w": 170, "h": 24, "type": "stone"}, {"x": 690, "y": 410, "w": 190, "h": 24, "type": "stone"}, {"x": 1070, "y": 372, "w": 160, "h": 24, "type": "stone"}, {"x": 1500, "y": 420, "w": 220, "h": 24, "type": "stone"}, {"x": 1950, "y": 390, "w": 190, "h": 24, "type": "stone"}], "hazards": [{"x": 425, "y": 555, "w": 45, "h": 80, "type": "river"}, {"x": 830, "y": 550, "w": 50, "h": 90, "type": "river"}, {"x": 1270, "y": 545, "w": 48, "h": 90, "type": "river"}, {"x": 1665, "y": 540, "w": 44, "h": 95, "type": "river"}, {"x": 2075, "y": 545, "w": 54, "h": 90, "type": "river"}], "animals": [{"type": "hare", "x": 520, "y": 480, "patrol": [480, 760]}, {"type": "reindeer", "x": 1020, "y": 455, "patrol": [930, 1240]}, {"type": "hare", "x": 1450, "y": 485, "patrol": [1350, 1610]}, {"type": "boar", "x": 1820, "y": 458, "patrol": [1725, 2050]}, {"type": "reindeer", "x": 2260, "y": 475, "patrol": [2160, 2450]}], "pickups": [{"kind": "herb", "x": 735, "y": 375}, {"kind": "flint", "x": 1125, "y": 338}, {"kind": "herb", "x": 2025, "y": 355}]}, {"id": "ravine", "name": "Brett 2: Ravinedalen", "subtitle": "Hjorten med de brede gevirmålene", "story": "Nede i ravinen står vinden stille. Dyrene hører alt. Én feil bevegelse kan sende hele flokken i panikk.", "width": 3300, "height": 760, "ambient": "ravine", "start": {"x": 70, "y": 430}, "objective": {"meat": 9, "hides": 2, "trophy": 1, "text": "Fell storhjorten, samle 9 kjøtt og 2 skinn, og nå bålplassen."}, "exit": {"x": 3130, "y": 462, "w": 130, "h": 90, "label": "Bålplass"}, "platforms": [{"x": 0, "y": 525, "w": 350, "h": 95, "type": "earth"}, {"x": 400, "y": 555, "w": 310, "h": 85, "type": "earth"}, {"x": 760, "y": 520, "w": 330, "h": 100, "type": "earth"}, {"x": 1135, "y": 552, "w": 350, "h": 90, "type": "earth"}, {"x": 1535, "y": 515, "w": 340, "h": 100, "type": "earth"}, {"x": 1930, "y": 545, "w": 360, "h": 90, "type": "earth"}, {"x": 2335, "y": 520, "w": 350, "h": 100, "type": "earth"}, {"x": 2735, "y": 545, "w": 565, "h": 90, "type": "earth"}, {"x": 250, "y": 420, "w": 185, "h": 24, "type": "stone"}, {"x": 615, "y": 390, "w": 190, "h": 24, "type": "stone"}, {"x": 975, "y": 410, "w": 170, "h": 24, "type": "stone"}, {"x": 1345, "y": 385, "w": 185, "h": 24, "type": "stone"}, {"x": 1760, "y": 405, "w": 190, "h": 24, "type": "stone"}, {"x": 2140, "y": 385, "w": 175, "h": 24, "type": "stone"}, {"x": 2570, "y": 410, "w": 185, "h": 24, "type": "stone"}], "hazards": [{"x": 350, "y": 590, "w": 50, "h": 90, "type": "ravine"}, {"x": 710, "y": 585, "w": 50, "h": 90, "type": "ravine"}, {"x": 1090, "y": 570, "w": 45, "h": 100, "type": "ravine"}, {"x": 1485, "y": 585, "w": 50, "h": 90, "type": "ravine"}, {"x": 1875, "y": 565, "w": 55, "h": 100, "type": "ravine"}, {"x": 2290, "y": 585, "w": 45, "h": 90, "type": "ravine"}, {"x": 2685, "y": 570, "w": 50, "h": 100, "type": "ravine"}], "animals": [{"type": "wolf", "x": 520, "y": 510, "patrol": [430, 690]}, {"type": "reindeer", "x": 900, "y": 475, "patrol": [780, 1070]}, {"type": "boar", "x": 1260, "y": 506, "patrol": [1160, 1460]}, {"type": "reindeer", "x": 1680, "y": 470, "patrol": [1550, 1830]}, {"type": "wolf", "x": 2070, "y": 500, "patrol": [1940, 2250]}, {"type": "stag", "x": 2485, "y": 462, "patrol": [2370, 2670]}, {"type": "boar", "x": 2920, "y": 500, "patrol": [2760, 3090]}], "pickups": [{"kind": "herb", "x": 305, "y": 386}, {"kind": "flint", "x": 1385, "y": 350}, {"kind": "herb", "x": 2175, "y": 350}, {"kind": "charm", "x": 2620, "y": 376}]}]};
+  const FALLBACK_LEVELS = {"levels":[{"id":"riverbank","name":"Brett 1: Elvebredden","subtitle":"Første jakt etter vårflommen","story":"Røyken fra leiren ligger lavt over lyngen. Barna venter på kjøtt, og jegeren følger ferske spor langs elvebredden.","width":2700,"height":720,"ambient":"river","start":{"x":90,"y":386},"objective":{"meat":6,"hides":1,"text":"Samle minst 6 kjøtt og 1 skinn. Gå tilbake til leirbålet."},"exit":{"x":2520,"y":418,"w":120,"h":80,"label":"Leirbål"},"platforms":[{"x":0,"y":481,"w":430,"h":95,"type":"earth"},{"x":470,"y":501,"w":360,"h":90,"type":"earth"},{"x":880,"y":476,"w":390,"h":100,"type":"earth"},{"x":1320,"y":504,"w":340,"h":90,"type":"earth"},{"x":1710,"y":478,"w":360,"h":100,"type":"earth"},{"x":2130,"y":496,"w":570,"h":100,"type":"earth"},{"x":305,"y":374,"w":170,"h":24,"type":"stone"},{"x":690,"y":392,"w":190,"h":24,"type":"stone"},{"x":1070,"y":354,"w":160,"h":24,"type":"stone"},{"x":1500,"y":402,"w":220,"h":24,"type":"stone"},{"x":1950,"y":372,"w":190,"h":24,"type":"stone"},{"x":130,"y":440,"w":80,"h":18,"type":"stone"},{"x":530,"y":445,"w":90,"h":18,"type":"stone"},{"x":930,"y":432,"w":80,"h":18,"type":"stone"},{"x":1780,"y":432,"w":90,"h":18,"type":"stone"}],"hazards":[{"x":425,"y":531,"w":45,"h":80,"type":"river"},{"x":830,"y":526,"w":50,"h":90,"type":"river"},{"x":1270,"y":521,"w":48,"h":90,"type":"river"},{"x":1665,"y":516,"w":44,"h":95,"type":"river"},{"x":2075,"y":521,"w":54,"h":90,"type":"river"}],"animals":[{"type":"hare","x":520,"y":456,"patrol":[480,760]},{"type":"reindeer","x":1020,"y":431,"patrol":[930,1240]},{"type":"hare","x":1450,"y":461,"patrol":[1350,1610]},{"type":"boar","x":1820,"y":434,"patrol":[1725,2050]},{"type":"reindeer","x":2260,"y":451,"patrol":[2160,2450]}],"pickups":[{"kind":"herb","x":735,"y":357},{"kind":"flint","x":1125,"y":320},{"kind":"herb","x":2025,"y":337}]},{"id":"ravine","name":"Brett 2: Ravinedalen","subtitle":"Hjorten med de brede gevirmålene","story":"Nede i ravinen står vinden stille. Dyrene hører alt. Én feil bevegelse kan sende hele flokken i panikk.","width":3300,"height":760,"ambient":"ravine","start":{"x":70,"y":358},"objective":{"meat":9,"hides":2,"trophy":1,"text":"Fell storhjorten, samle 9 kjøtt og 2 skinn, og nå bålplassen."},"exit":{"x":3130,"y":390,"w":130,"h":90,"label":"Bålplass"},"platforms":[{"x":0,"y":453,"w":350,"h":95,"type":"earth"},{"x":400,"y":483,"w":310,"h":85,"type":"earth"},{"x":760,"y":448,"w":330,"h":100,"type":"earth"},{"x":1135,"y":480,"w":350,"h":90,"type":"earth"},{"x":1535,"y":443,"w":340,"h":100,"type":"earth"},{"x":1930,"y":473,"w":360,"h":90,"type":"earth"},{"x":2335,"y":448,"w":350,"h":100,"type":"earth"},{"x":2735,"y":473,"w":565,"h":90,"type":"earth"},{"x":250,"y":360,"w":185,"h":24,"type":"stone"},{"x":615,"y":330,"w":190,"h":24,"type":"stone"},{"x":975,"y":350,"w":170,"h":24,"type":"stone"},{"x":1345,"y":325,"w":185,"h":24,"type":"stone"},{"x":1760,"y":345,"w":190,"h":24,"type":"stone"},{"x":2140,"y":325,"w":175,"h":24,"type":"stone"},{"x":2570,"y":350,"w":185,"h":24,"type":"stone"},{"x":170,"y":420,"w":85,"h":18,"type":"stone"},{"x":515,"y":418,"w":90,"h":18,"type":"stone"},{"x":875,"y":410,"w":90,"h":18,"type":"stone"},{"x":1595,"y":412,"w":95,"h":18,"type":"stone"},{"x":2430,"y":410,"w":92,"h":18,"type":"stone"}],"hazards":[{"x":350,"y":518,"w":50,"h":90,"type":"ravine"},{"x":710,"y":513,"w":50,"h":90,"type":"ravine"},{"x":1090,"y":498,"w":45,"h":100,"type":"ravine"},{"x":1485,"y":513,"w":50,"h":90,"type":"ravine"},{"x":1875,"y":493,"w":55,"h":100,"type":"ravine"},{"x":2290,"y":513,"w":45,"h":90,"type":"ravine"},{"x":2685,"y":498,"w":50,"h":100,"type":"ravine"}],"animals":[{"type":"wolf","x":520,"y":438,"patrol":[430,690]},{"type":"reindeer","x":900,"y":403,"patrol":[780,1070]},{"type":"boar","x":1260,"y":434,"patrol":[1160,1460]},{"type":"reindeer","x":1680,"y":398,"patrol":[1550,1830]},{"type":"wolf","x":2070,"y":428,"patrol":[1940,2250]},{"type":"stag","x":2485,"y":390,"patrol":[2370,2670]},{"type":"boar","x":2920,"y":428,"patrol":[2760,3090]}],"pickups":[{"kind":"herb","x":305,"y":326},{"kind":"flint","x":1385,"y":290},{"kind":"herb","x":2175,"y":290},{"kind":"charm","x":2620,"y":316}]}]};
 
   const canvas = document.getElementById("game");
   const ctx = canvas.getContext("2d");
@@ -147,12 +147,20 @@
         meat: 0,
         hides: 0,
         bones: 0,
+        herbs: 0,
         trophy: 0,
+        totalMeat: 0,
+        totalHides: 0,
+        totalBones: 0,
+        totalHerbs: 0,
+        totalTrophy: 0,
         time: 0,
         hunts: 0,
         animals: 0,
         damageTaken: 0
       };
+      this.upgrades = { jump: 0, vitality: 0, spear: 0 };
+      this.completedLevelSummary = null;
       this.best = Number(localStorage.getItem("stammen_best_score") || 0);
       this.particles = [];
       this.projectiles = [];
@@ -163,9 +171,12 @@
 
     start() {
       this.global = {
-        score: 0, meat: 0, hides: 0, bones: 0, trophy: 0, time: 0, hunts: 0,
-        animals: 0, damageTaken: 0
+        score: 0, meat: 0, hides: 0, bones: 0, herbs: 0, trophy: 0,
+        totalMeat: 0, totalHides: 0, totalBones: 0, totalHerbs: 0, totalTrophy: 0,
+        time: 0, hunts: 0, animals: 0, damageTaken: 0
       };
+      this.upgrades = { jump: 0, vitality: 0, spear: 0 };
+      this.completedLevelSummary = null;
       this.levelIndex = 0;
       this.loadLevel(0);
       this.state = "playing";
@@ -193,8 +204,11 @@
         vy: 0,
         facing: 1,
         onGround: false,
-        health: 100,
-        stamina: 100,
+        health: this.getMaxHealth(),
+        maxHealth: this.getMaxHealth(),
+        stamina: this.getMaxStamina(),
+        maxStamina: this.getMaxStamina(),
+        jumpsLeft: this.getExtraJumps(),
         invuln: 0,
         attackCooldown: 0,
         throwCooldown: 0,
@@ -241,6 +255,86 @@
       this.log(`${this.level.name} — ${this.level.story}`);
     }
 
+    getJumpPower() {
+      return 720 + this.upgrades.jump * 90;
+    }
+
+    getExtraJumps() {
+      return 1;
+    }
+
+    getMaxHealth() {
+      return 100 + this.upgrades.vitality * 20;
+    }
+
+    getMaxStamina() {
+      return 100 + this.upgrades.vitality * 18;
+    }
+
+    getMeleeDamage() {
+      return 1 + this.upgrades.spear;
+    }
+
+    getThrowDamage() {
+      return 2 + this.upgrades.spear;
+    }
+
+    getUpgradeCost(key) {
+      return upgradeDefs[key].cost(this.upgrades[key]);
+    }
+
+    canAfford(cost) {
+      return (!cost.meat || this.global.meat >= cost.meat)
+        && (!cost.hides || this.global.hides >= cost.hides)
+        && (!cost.bones || this.global.bones >= cost.bones)
+        && (!cost.herbs || this.global.herbs >= cost.herbs);
+    }
+
+    spendResources(cost) {
+      this.global.meat -= cost.meat || 0;
+      this.global.hides -= cost.hides || 0;
+      this.global.bones -= cost.bones || 0;
+      this.global.herbs -= cost.herbs || 0;
+    }
+
+    formatCost(cost) {
+      const parts = [];
+      if (cost.meat) parts.push(`${cost.meat} kjøtt`);
+      if (cost.hides) parts.push(`${cost.hides} skinn`);
+      if (cost.bones) parts.push(`${cost.bones} bein`);
+      if (cost.herbs) parts.push(`${cost.herbs} urter`);
+      return parts.join(", ");
+    }
+
+    purchaseUpgrade(key) {
+      const def = upgradeDefs[key];
+      if (!def) return;
+      if (this.upgrades[key] >= def.max) {
+        this.log(`${def.label} er allerede fullt utviklet.`);
+        return;
+      }
+      const cost = this.getUpgradeCost(key);
+      if (!this.canAfford(cost)) {
+        this.log(`Du mangler ressurser til ${def.label.toLowerCase()}: ${this.formatCost(cost)}.`);
+        return;
+      }
+      this.spendResources(cost);
+      this.upgrades[key] += 1;
+      if (this.player) {
+        this.player.maxHealth = this.getMaxHealth();
+        this.player.maxStamina = this.getMaxStamina();
+        this.player.health = Math.min(this.player.maxHealth, this.player.health + 18);
+        this.player.stamina = this.player.maxStamina;
+        this.player.jumpsLeft = this.getExtraJumps();
+      }
+      this.log(`Ved bålet forbedrer stammen utstyret ditt. ${def.label} er oppgradert.`);
+    }
+
+    openCamp() {
+      this.state = "camp";
+      this.log("Du er tilbake i leiren. Bruk ressursene på oppgraderinger før neste jakt.");
+    }
+
     makeDecor() {
       const decor = [];
       for (let x = 0; x < this.level.width; x += 70) {
@@ -277,17 +371,28 @@
     }
 
     handleMetaInput() {
-      if (this.consumeKey("KeyP")) {
-        if (this.state === "playing") this.state = "paused";
-        else if (this.state === "paused") this.state = "playing";
+      if (this.state === "playing" || this.state === "paused") {
+        if (this.consumeKey("KeyP")) {
+          if (this.state === "playing") this.state = "paused";
+          else if (this.state === "paused") this.state = "playing";
+        }
       }
       if (this.consumeKey("KeyM")) {
         this.sound.setMuted(!this.sound.muted);
         this.log(this.sound.muted ? "Lyden er dempet." : "Trommene høres igjen.");
       }
+      if (this.state === "camp") {
+        if (this.consumeKey("Digit1")) this.purchaseUpgrade("jump");
+        if (this.consumeKey("Digit2")) this.purchaseUpgrade("vitality");
+        if (this.consumeKey("Digit3")) this.purchaseUpgrade("spear");
+      }
       if (this.consumeKey("Enter")) {
-        if (this.state === "levelComplete") this.nextLevel();
-        else if (this.state === "gameOver") this.restartLevel();
+        if (this.state === "levelComplete") {
+          if (this.levelIndex + 1 >= this.levels.length) this.victory();
+          else this.openCamp();
+        } else if (this.state === "camp") {
+          this.nextLevel();
+        } else if (this.state === "gameOver") this.restartLevel();
         else if (this.state === "victory") this.start();
       }
     }
@@ -340,12 +445,21 @@
       p.vx = clamp(p.vx, -maxSpeed, maxSpeed);
 
       const jumpPressed = this.consumeKey("Space") || this.consumeKey("ArrowUp") || this.consumeKey("KeyW");
-      if (jumpPressed && p.onGround && p.stamina >= 8) {
-        p.vy = -620;
-        p.onGround = false;
-        p.stamina -= 8;
-        this.sound.play("jump", 0.28);
-        this.emitDust(p.x + p.w / 2, p.y + p.h, 8);
+      if (jumpPressed && p.stamina >= 8) {
+        if (p.onGround) {
+          p.vy = -this.getJumpPower();
+          p.onGround = false;
+          p.jumpsLeft = this.getExtraJumps();
+          p.stamina -= 8;
+          this.sound.play("jump", 0.28);
+          this.emitDust(p.x + p.w / 2, p.y + p.h, 8);
+        } else if (p.jumpsLeft > 0) {
+          p.vy = -this.getJumpPower() * 0.92;
+          p.jumpsLeft -= 1;
+          p.stamina -= 10;
+          this.sound.play("jump", 0.24);
+          this.emitSparkles(p.x + p.w / 2, p.y + p.h / 2, 6, "#d6c480");
+        }
       }
 
       if ((this.consumeKey("KeyJ") || this.consumeKey("ControlLeft")) && p.attackCooldown <= 0 && p.stamina >= 12) {
@@ -362,7 +476,10 @@
       p.onGround = false;
       this.resolvePlatforms(p, "y");
       p.x = clamp(p.x, 0, this.level.width - p.w);
-      if (p.onGround) p.lastSafe = { x: p.x, y: p.y };
+      if (p.onGround) {
+        p.lastSafe = { x: p.x, y: p.y };
+        p.jumpsLeft = this.getExtraJumps();
+      }
 
       p.invuln = Math.max(0, p.invuln - dt);
       p.attackCooldown = Math.max(0, p.attackCooldown - dt);
@@ -371,7 +488,7 @@
 
       p.stamina += (p.crouch ? 30 : 21) * dt;
       if (left || right) p.stamina -= (p.crouch ? 2 : 5) * dt;
-      p.stamina = clamp(p.stamina, 0, 100);
+      p.stamina = clamp(p.stamina, 0, p.maxStamina);
 
       p.noise = Math.abs(p.vx) / maxSpeed;
       if (p.crouch) p.noise *= 0.25;
@@ -430,7 +547,7 @@
       for (const animal of this.animals) {
         if (!animal.dead && rectsOverlap(hitbox, animal)) {
           hit = true;
-          this.damageAnimal(animal, 1, p.facing, "Spydet treffer rent.");
+          this.damageAnimal(animal, this.getMeleeDamage(), p.facing, "Spydet treffer rent.");
         }
       }
       if (!hit) this.emitDust(hitbox.x + hitbox.w / 2, hitbox.y + hitbox.h / 2, 4);
@@ -474,7 +591,7 @@
         }
         for (const animal of this.animals) {
           if (!animal.dead && rectsOverlap(spear, animal)) {
-            this.damageAnimal(animal, 2, spear.facing, "Et kastet spyd borer seg inn i byttet.");
+            this.damageAnimal(animal, this.getThrowDamage(), spear.facing, "Et kastet spyd borer seg inn i byttet.");
             spear.stuck = true;
             spear.life = 0.1;
             break;
@@ -511,6 +628,10 @@
       this.global.hides += stats.hides || 0;
       this.global.bones += stats.bones || 0;
       this.global.trophy += stats.trophy || 0;
+      this.global.totalMeat += stats.meat || 0;
+      this.global.totalHides += stats.hides || 0;
+      this.global.totalBones += stats.bones || 0;
+      this.global.totalTrophy += stats.trophy || 0;
       this.global.animals += 1;
       const scoreGain = 100 + (stats.meat || 0) * 35 + (stats.trophy || 0) * 300;
       this.global.score += scoreGain;
@@ -624,11 +745,13 @@
           const s = pickupStats[item.kind];
           this.sound.play("pickup", 0.4);
           if (s.value === "heal") {
-            p.health = clamp(p.health + 24, 0, 100);
+            p.health = clamp(p.health + 24, 0, p.maxHealth);
             this.levelGains.herbs += 1;
+            this.global.herbs += 1;
+            this.global.totalHerbs += 1;
             this.log("Du knuser en legeurt mellom fingrene. Blodet stopper, og pusten roer seg.");
           } else if (s.value === "stamina") {
-            p.stamina = 100;
+            p.stamina = p.maxStamina;
             this.global.score += 35;
             this.log("Flintstein skjerper spydspissen. Neste kast kjennes tryggere.");
           } else {
@@ -653,7 +776,7 @@
     damagePlayer(amount, reason) {
       const p = this.player;
       if (p.invuln > 0) return;
-      p.health = clamp(p.health - amount, 0, 100);
+      p.health = clamp(p.health - amount, 0, p.maxHealth);
       p.invuln = 1.0;
       this.global.damageTaken += amount;
       this.shake = Math.max(this.shake, 0.4);
@@ -746,9 +869,12 @@
     }
 
     updateCamera(dt) {
-      const targetX = clamp(this.player.x + this.player.w / 2 - WIDTH * 0.42, 0, this.level.width - WIDTH);
+      const maxCamX = Math.max(0, this.level.width - WIDTH);
+      const maxCamY = Math.max(0, this.level.height - HEIGHT);
+      const targetX = clamp(this.player.x + this.player.w / 2 - WIDTH * 0.42, 0, maxCamX);
+      const targetY = clamp(this.player.y + this.player.h / 2 - HEIGHT * 0.62, 0, maxCamY);
       this.camera.x += (targetX - this.camera.x) * clamp(dt * 6, 0, 1);
-      this.camera.y = 0;
+      this.camera.y += (targetY - this.camera.y) * clamp(dt * 5, 0, 1);
     }
 
     emitDust(x, y, count) {
@@ -815,6 +941,7 @@
 
       if (this.state === "paused") this.drawPause();
       if (this.state === "levelComplete") this.drawLevelComplete();
+      if (this.state === "camp") this.drawCamp();
       if (this.state === "gameOver") this.drawGameOver();
       if (this.state === "victory") this.drawVictory();
 
@@ -1201,8 +1328,8 @@
       ctx.fillStyle = "#cdbb88";
       ctx.fillText(this.level.subtitle, 25, 56);
 
-      this.drawBar(25, 68, 160, 14, this.player.health / 100, "#b33428", "Helse");
-      this.drawBar(210, 68, 160, 14, this.player.stamina / 100, "#d4a64c", "Pust");
+      this.drawBar(25, 68, 160, 14, this.player.health / this.player.maxHealth, "#b33428", `Helse ${Math.ceil(this.player.health)}/${this.player.maxHealth}`);
+      this.drawBar(210, 68, 160, 14, this.player.stamina / this.player.maxStamina, "#d4a64c", `Pust ${Math.ceil(this.player.stamina)}/${this.player.maxStamina}`);
 
       ctx.fillStyle = "rgba(8, 10, 8, 0.66)";
       ctx.fillRect(WIDTH - 310, 12, 298, 96);
@@ -1210,10 +1337,11 @@
       ctx.strokeRect(WIDTH - 310, 12, 298, 96);
       ctx.fillStyle = "#f2dfad";
       ctx.font = "15px monospace";
-      ctx.fillText(`Kjøtt ${this.levelGains.meat}/${this.level.objective.meat || 0}`, WIDTH - 292, 38);
-      ctx.fillText(`Skinn ${this.levelGains.hides}/${this.level.objective.hides || 0}`, WIDTH - 292, 60);
+      ctx.fillText(`Kjøtt ${this.levelGains.meat}/${this.level.objective.meat || 0}`, WIDTH - 292, 32);
+      ctx.fillText(`Skinn ${this.levelGains.hides}/${this.level.objective.hides || 0}`, WIDTH - 292, 50);
+      ctx.fillText(`Lager ${this.global.meat} kjøtt / ${this.global.hides} skinn / ${this.global.bones} bein`, WIDTH - 292, 68);
       const trophyNeed = this.level.objective.trophy ? ` Trofé ${this.levelGains.trophy}/${this.level.objective.trophy}` : "";
-      ctx.fillText(`Poeng ${this.global.score}${trophyNeed}`, WIDTH - 292, 82);
+      ctx.fillText(`Poeng ${this.global.score}${trophyNeed}`, WIDTH - 292, 86);
 
       if (this.messageTimer > 0) {
         drawTextBox(this.message, 18, HEIGHT - 92, 620, { font: "16px monospace", color: "#f4dfaa" });
@@ -1227,7 +1355,7 @@
       ctx.fillRect(WIDTH - 335, HEIGHT - 36, 323, 24);
       ctx.fillStyle = "#d8c897";
       ctx.font = "13px monospace";
-      ctx.fillText("A/D: løp  Space: hopp  J: støt  K: kast  Shift: snik", WIDTH - 325, HEIGHT - 20);
+      ctx.fillText("A/D: løp  Space: hopp + dobbelthopp  J: støt  K: kast", WIDTH - 325, HEIGHT - 20);
     }
 
     drawBar(x, y, w, h, pct, color, label) {
@@ -1260,12 +1388,62 @@
       this.drawOverlay(lines[0], lines.slice(1).join("\n"), "Enter");
     }
 
+    drawCamp() {
+      ctx.fillStyle = "rgba(0, 0, 0, 0.7)";
+      ctx.fillRect(0, 0, WIDTH, HEIGHT);
+      const boxW = 760;
+      const boxH = 360;
+      const x = (WIDTH - boxW) / 2;
+      const y = (HEIGHT - boxH) / 2;
+      ctx.fillStyle = "rgba(18, 22, 16, 0.96)";
+      ctx.fillRect(x, y, boxW, boxH);
+      ctx.strokeStyle = "#8b7443";
+      ctx.lineWidth = 4;
+      ctx.strokeRect(x, y, boxW, boxH);
+
+      ctx.fillStyle = "#f0cf82";
+      ctx.font = "30px monospace";
+      ctx.fillText("Leiren venter", x + 28, y + 44);
+      ctx.fillStyle = "#f3e1ab";
+      ctx.font = "16px monospace";
+      ctx.fillText("Bruk ressursene du har tatt med hjem før neste brett.", x + 28, y + 72);
+      ctx.fillText(`Lager: ${this.global.meat} kjøtt, ${this.global.hides} skinn, ${this.global.bones} bein, ${this.global.herbs} urter`, x + 28, y + 98);
+
+      const entries = [
+        ["1", "jump"],
+        ["2", "vitality"],
+        ["3", "spear"]
+      ];
+      entries.forEach((entry, i) => {
+        const [key, name] = entry;
+        const def = upgradeDefs[name];
+        const cost = this.getUpgradeCost(name);
+        const level = this.upgrades[name];
+        const rowY = y + 138 + i * 64;
+        ctx.fillStyle = "rgba(40, 32, 20, 0.72)";
+        ctx.fillRect(x + 24, rowY - 18, boxW - 48, 46);
+        ctx.strokeStyle = "#5f4b28";
+        ctx.strokeRect(x + 24, rowY - 18, boxW - 48, 46);
+        ctx.fillStyle = "#f4dfaa";
+        ctx.font = "18px monospace";
+        ctx.fillText(`[${key}] ${def.label}  Nivå ${level}/${def.max}`, x + 36, rowY);
+        ctx.font = "14px monospace";
+        ctx.fillStyle = "#d4c08e";
+        const suffix = level >= def.max ? "FULLT" : `Kostnad: ${this.formatCost(cost)}`;
+        ctx.fillText(`${def.desc} ${suffix}`, x + 36, rowY + 18);
+      });
+
+      ctx.fillStyle = "#d6c38e";
+      ctx.font = "15px monospace";
+      ctx.fillText("Trykk 1, 2 eller 3 for å kjøpe oppgraderinger. Trykk Enter for neste brett.", x + 28, y + boxH - 28);
+    }
+
     drawVictory() {
       const minutes = Math.floor(this.global.time / 60);
       const seconds = Math.floor(this.global.time % 60).toString().padStart(2, "0");
       const text = [
         "Stammen overlever natten.",
-        `Total fangst: ${this.global.meat} kjøtt, ${this.global.hides} skinn, ${this.global.bones} bein.`,
+        `Total fangst: ${this.global.totalMeat} kjøtt, ${this.global.totalHides} skinn, ${this.global.totalBones} bein og ${this.global.totalHerbs} urter.`,
         `Dyr felt: ${this.global.animals}. Skade tatt: ${this.global.damageTaken}. Tid: ${minutes}:${seconds}.`,
         `Poeng: ${this.global.score}. Beste poengsum: ${this.best}.`,
         "Trykk Enter for ny jakt."
