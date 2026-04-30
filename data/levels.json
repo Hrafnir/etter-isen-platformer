@@ -1,0 +1,480 @@
+{
+  "levels": [
+    {
+      "id": "riverbank",
+      "name": "Brett 1: Elvebredden",
+      "subtitle": "Første jakt etter vårflommen",
+      "story": "Røyken fra leiren ligger lavt over lyngen. Barna venter på kjøtt, og jegeren følger ferske spor langs elvebredden.",
+      "width": 2700,
+      "height": 720,
+      "ambient": "river",
+      "start": {
+        "x": 90,
+        "y": 410
+      },
+      "objective": {
+        "meat": 6,
+        "hides": 1,
+        "text": "Samle minst 6 kjøtt og 1 skinn. Gå tilbake til leirbålet."
+      },
+      "exit": {
+        "x": 2520,
+        "y": 442,
+        "w": 120,
+        "h": 80,
+        "label": "Leirbål"
+      },
+      "platforms": [
+        {
+          "x": 0,
+          "y": 505,
+          "w": 430,
+          "h": 95,
+          "type": "earth"
+        },
+        {
+          "x": 470,
+          "y": 525,
+          "w": 360,
+          "h": 90,
+          "type": "earth"
+        },
+        {
+          "x": 880,
+          "y": 500,
+          "w": 390,
+          "h": 100,
+          "type": "earth"
+        },
+        {
+          "x": 1320,
+          "y": 528,
+          "w": 340,
+          "h": 90,
+          "type": "earth"
+        },
+        {
+          "x": 1710,
+          "y": 502,
+          "w": 360,
+          "h": 100,
+          "type": "earth"
+        },
+        {
+          "x": 2130,
+          "y": 520,
+          "w": 570,
+          "h": 100,
+          "type": "earth"
+        },
+        {
+          "x": 305,
+          "y": 392,
+          "w": 170,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 690,
+          "y": 410,
+          "w": 190,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 1070,
+          "y": 372,
+          "w": 160,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 1500,
+          "y": 420,
+          "w": 220,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 1950,
+          "y": 390,
+          "w": 190,
+          "h": 24,
+          "type": "stone"
+        }
+      ],
+      "hazards": [
+        {
+          "x": 425,
+          "y": 555,
+          "w": 45,
+          "h": 80,
+          "type": "river"
+        },
+        {
+          "x": 830,
+          "y": 550,
+          "w": 50,
+          "h": 90,
+          "type": "river"
+        },
+        {
+          "x": 1270,
+          "y": 545,
+          "w": 48,
+          "h": 90,
+          "type": "river"
+        },
+        {
+          "x": 1665,
+          "y": 540,
+          "w": 44,
+          "h": 95,
+          "type": "river"
+        },
+        {
+          "x": 2075,
+          "y": 545,
+          "w": 54,
+          "h": 90,
+          "type": "river"
+        }
+      ],
+      "animals": [
+        {
+          "type": "hare",
+          "x": 520,
+          "y": 480,
+          "patrol": [
+            480,
+            760
+          ]
+        },
+        {
+          "type": "reindeer",
+          "x": 1020,
+          "y": 455,
+          "patrol": [
+            930,
+            1240
+          ]
+        },
+        {
+          "type": "hare",
+          "x": 1450,
+          "y": 485,
+          "patrol": [
+            1350,
+            1610
+          ]
+        },
+        {
+          "type": "boar",
+          "x": 1820,
+          "y": 458,
+          "patrol": [
+            1725,
+            2050
+          ]
+        },
+        {
+          "type": "reindeer",
+          "x": 2260,
+          "y": 475,
+          "patrol": [
+            2160,
+            2450
+          ]
+        }
+      ],
+      "pickups": [
+        {
+          "kind": "herb",
+          "x": 735,
+          "y": 375
+        },
+        {
+          "kind": "flint",
+          "x": 1125,
+          "y": 338
+        },
+        {
+          "kind": "herb",
+          "x": 2025,
+          "y": 355
+        }
+      ]
+    },
+    {
+      "id": "ravine",
+      "name": "Brett 2: Ravinedalen",
+      "subtitle": "Hjorten med de brede gevirmålene",
+      "story": "Nede i ravinen står vinden stille. Dyrene hører alt. Én feil bevegelse kan sende hele flokken i panikk.",
+      "width": 3300,
+      "height": 760,
+      "ambient": "ravine",
+      "start": {
+        "x": 70,
+        "y": 430
+      },
+      "objective": {
+        "meat": 9,
+        "hides": 2,
+        "trophy": 1,
+        "text": "Fell storhjorten, samle 9 kjøtt og 2 skinn, og nå bålplassen."
+      },
+      "exit": {
+        "x": 3130,
+        "y": 462,
+        "w": 130,
+        "h": 90,
+        "label": "Bålplass"
+      },
+      "platforms": [
+        {
+          "x": 0,
+          "y": 525,
+          "w": 350,
+          "h": 95,
+          "type": "earth"
+        },
+        {
+          "x": 400,
+          "y": 555,
+          "w": 310,
+          "h": 85,
+          "type": "earth"
+        },
+        {
+          "x": 760,
+          "y": 520,
+          "w": 330,
+          "h": 100,
+          "type": "earth"
+        },
+        {
+          "x": 1135,
+          "y": 552,
+          "w": 350,
+          "h": 90,
+          "type": "earth"
+        },
+        {
+          "x": 1535,
+          "y": 515,
+          "w": 340,
+          "h": 100,
+          "type": "earth"
+        },
+        {
+          "x": 1930,
+          "y": 545,
+          "w": 360,
+          "h": 90,
+          "type": "earth"
+        },
+        {
+          "x": 2335,
+          "y": 520,
+          "w": 350,
+          "h": 100,
+          "type": "earth"
+        },
+        {
+          "x": 2735,
+          "y": 545,
+          "w": 565,
+          "h": 90,
+          "type": "earth"
+        },
+        {
+          "x": 250,
+          "y": 420,
+          "w": 185,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 615,
+          "y": 390,
+          "w": 190,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 975,
+          "y": 410,
+          "w": 170,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 1345,
+          "y": 385,
+          "w": 185,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 1760,
+          "y": 405,
+          "w": 190,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 2140,
+          "y": 385,
+          "w": 175,
+          "h": 24,
+          "type": "stone"
+        },
+        {
+          "x": 2570,
+          "y": 410,
+          "w": 185,
+          "h": 24,
+          "type": "stone"
+        }
+      ],
+      "hazards": [
+        {
+          "x": 350,
+          "y": 590,
+          "w": 50,
+          "h": 90,
+          "type": "ravine"
+        },
+        {
+          "x": 710,
+          "y": 585,
+          "w": 50,
+          "h": 90,
+          "type": "ravine"
+        },
+        {
+          "x": 1090,
+          "y": 570,
+          "w": 45,
+          "h": 100,
+          "type": "ravine"
+        },
+        {
+          "x": 1485,
+          "y": 585,
+          "w": 50,
+          "h": 90,
+          "type": "ravine"
+        },
+        {
+          "x": 1875,
+          "y": 565,
+          "w": 55,
+          "h": 100,
+          "type": "ravine"
+        },
+        {
+          "x": 2290,
+          "y": 585,
+          "w": 45,
+          "h": 90,
+          "type": "ravine"
+        },
+        {
+          "x": 2685,
+          "y": 570,
+          "w": 50,
+          "h": 100,
+          "type": "ravine"
+        }
+      ],
+      "animals": [
+        {
+          "type": "wolf",
+          "x": 520,
+          "y": 510,
+          "patrol": [
+            430,
+            690
+          ]
+        },
+        {
+          "type": "reindeer",
+          "x": 900,
+          "y": 475,
+          "patrol": [
+            780,
+            1070
+          ]
+        },
+        {
+          "type": "boar",
+          "x": 1260,
+          "y": 506,
+          "patrol": [
+            1160,
+            1460
+          ]
+        },
+        {
+          "type": "reindeer",
+          "x": 1680,
+          "y": 470,
+          "patrol": [
+            1550,
+            1830
+          ]
+        },
+        {
+          "type": "wolf",
+          "x": 2070,
+          "y": 500,
+          "patrol": [
+            1940,
+            2250
+          ]
+        },
+        {
+          "type": "stag",
+          "x": 2485,
+          "y": 462,
+          "patrol": [
+            2370,
+            2670
+          ]
+        },
+        {
+          "type": "boar",
+          "x": 2920,
+          "y": 500,
+          "patrol": [
+            2760,
+            3090
+          ]
+        }
+      ],
+      "pickups": [
+        {
+          "kind": "herb",
+          "x": 305,
+          "y": 386
+        },
+        {
+          "kind": "flint",
+          "x": 1385,
+          "y": 350
+        },
+        {
+          "kind": "herb",
+          "x": 2175,
+          "y": 350
+        },
+        {
+          "kind": "charm",
+          "x": 2620,
+          "y": 376
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stammen etter Isen</title>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-shell" aria-label="Stammen etter Isen">
+    <canvas id="game" width="960" height="540" aria-label="Platformspill"></canvas>
+
+    <section id="start-panel" class="panel">
+      <img src="assets/images/title_scene.png" alt="Pixelart stemningsbilde med jegere, rein og leirbål" />
+      <div class="panel-card">
+        <h1>Stammen etter Isen</h1>
+        <p>
+          Et lite mesolittisk platformspill om jakt, risiko og hjemkomst.
+          Fell byttedyr, samle ressurser og bring kjøttet tilbake til leiren.
+        </p>
+        <button id="start-button">Start jakt</button>
+        <button id="how-button" class="secondary">Kontroller</button>
+        <div id="how-to" class="hidden">
+          <p><strong>Bevegelse:</strong> A/D eller piltaster. <strong>Hopp:</strong> W, pil opp eller Space.</p>
+          <p><strong>Snik:</strong> Shift. <strong>Spydstøt:</strong> J. <strong>Kast spyd:</strong> K. <strong>Pause:</strong> P. <strong>Lyd:</strong> M.</p>
+          <p>Dyrene reagerer på avstand, skade og bråk. Reinsdyr kan rømme eller angripe. Villsvin og ulv er mer aggressive.</p>
+        </div>
+      </div>
+    </section>
+
+    <audio id="music" loop preload="auto" src="assets/audio/primitive_drums_loop.wav"></audio>
+  </main>
+  <script src="src/game.js"></script>
+</body>
+</html>
